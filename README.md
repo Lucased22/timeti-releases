@@ -8,9 +8,11 @@ Este repositório guarda só as versões do app para testes.
 
 ## Baixar
 
-**[Baixar Timeti v0.2.0 (timeti.apk)](https://github.com/Lucased22/timeti-releases/releases/download/v0.2.0/timeti.apk)**
+A versão atual é a **0.3.0**.
 
-Ou aponte a câmera do celular para o QR code:
+**[Baixar o Timeti (timeti.apk)](https://github.com/Lucased22/timeti-releases/releases/latest/download/timeti.apk)**
+
+Esse link baixa sempre a versão mais nova. O QR code abaixo aponta para o mesmo endereço:
 
 ![QR code para baixar o Timeti](qrcode-baixar-timeti.png)
 
