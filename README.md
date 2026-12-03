@@ -8,7 +8,7 @@ Este repositório guarda só as versões do app para testes.
 
 ## Baixar
 
-A versão atual é a **0.3.0**.
+A versão atual é a **0.4.0**.
 
 **[Baixar o Timeti (timeti.apk)](https://github.com/Lucased22/timeti-releases/releases/latest/download/timeti.apk)**
 
